@@ -59,7 +59,7 @@ def train_model(data_path: str) -> Pipeline:
     return model
 
 
-st.set_page_config(page_title="Titanic 生存預測", page_icon="🚢")
+st.set_page_config(page_title="Titanic 生存預測666", page_icon="🚢")
 st.title("🚢 Titanic 生存預測")
 st.write("輸入乘客資料，使用隨機森林模型預測生存結果。")
 
